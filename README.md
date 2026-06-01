@@ -1,16 +1,33 @@
-# fire_chat
+# Flutter Chat App — Real-Time Messaging App
 
-A new Flutter project.
+A real-time one-to-one chat application built with Flutter and Firebase.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- 💬 Real-time messaging with Firebase Firestore
+- 🔐 End-to-end encryption
+- 📸 Media sharing (images)
+- 👁️ Read receipts & online status
+- 🔔 Push notifications (FCM)
+- 📱 Smooth scroll performance with efficient pagination
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Framework:** Flutter (Dart)
+- **Backend:** Firebase Firestore
+- **Authentication:** Firebase Auth
+- **Notifications:** Firebase Cloud Messaging (FCM)
+- **State Management:** GetX / Provider
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screens
+
+- Login / Register
+- Chat List
+- One-to-One Chat Screen
+- Media Sharing
+
+## Author
+
+Nikhil Bangarwa — Flutter Developer  
+📧 nikhilbangarwa280@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/nikhil-bangarwa-502429349)
